@@ -1,0 +1,1 @@
+# Tietorakenteiden harjoitustyö alkukesä 2016
