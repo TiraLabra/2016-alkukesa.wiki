@@ -3,6 +3,8 @@
 
 * Palautus 1: sunnuntai 22.5. klo 23:59
     * Aihe päätetty ja ilmoitettu ohjaajille. 
+        * Ilmoita samalla myös käyttämäsi ohjelmointikieli ja aiotko suorittaa kurssin viiden opintopisteen laajuisena
+        * Tämä kannattaa tehdä hyvissä ajoin ennen palautusdeadlinea, varsinkin jos aiheen sopivuudesta on epävarmuutta
     * Dokumentaatio: Määrittelydokumentti valmis. 
     * Viikkoraportti numero 1: Kirjoitettu ensimmäinen viikkoraportti (ks. [Palautukset](Palautukset))
     * Versionhallinta: Alustettu versionhallinta (Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään! Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
