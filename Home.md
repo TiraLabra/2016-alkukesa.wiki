@@ -10,7 +10,7 @@ Kaikille pakollinen aloitustilaisuus keskiviikkona 18.5. klo 16-18 luokassa B119
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
 ## Ohjaus
-Ohjausajat ilmoitetaan myöhemmin.
+Ohjausta alustavasti keskiviikkoisin klo 14-16 exactumin 2.kerroksen käytävällä, muita ohjausaikoja voi sopia tarvittaessa. 
 
 ## Demotilaisuudet
 Kaikille pakollinen demotilaisuus järjestetään viimeisellä viikolla (20.-23.6.). Tarkka aika ilmoitetaan/sovitaan myöhemmin. 
@@ -37,7 +37,23 @@ Opiskelija, joka haluaa suorittaa kurssin viiden opintopisteen arvoisesti keskus
 * Voiko algoritmin aikavaativuutta parantaa lisäämällä tilavaativuutta? Miten?
 
 ## Arvosteluperusteet 
-Tarkemmat arvosteluperusteet tulossa, osa pisteistä tulee viikottaisten palautusten perusteella.
+* Ohjelma: 32 p
+   * Toimivuus ja ominaisuudet 12 p
+   * Testaus 10 p
+   * Dokumentoiva koodi (JavaDoc sekä itsedokumentoiva) 5 p
+   * Ohjelmakoodin selkeys 5 p
+
+* Dokumentaatio 11 p
+   * Aiheen määrittely 2p
+   * Ongelman toteutus 3p
+   * Testaus 4p (myös suorituskykytestaus!)
+   * Käyttöohje 2p
+
+* Arvostelu kurssin aikana 17p
+    * Vertaisarvioinnit 2 * 2p = 4p
+    * Viikkopalautukset 1p +  4 x 3p = 13 p
+
+(Yhteensä 60 p)
 
 Kurssin hyväksytysti suorittaminen vaatii ohjelmalta itsetoteutettuja tietorakenteita sekä toiminnallisuutta. Kukin työ arvioidaan omana kokonaisuutenaan, alla viitteelliset pisterajat.
 
@@ -46,6 +62,4 @@ Kurssin hyväksytysti suorittaminen vaatii ohjelmalta itsetoteutettuja tietorake
 * 3: 40 p
 * 2: 35 p
 * 1: 30 p
-
-
 
