@@ -1,10 +1,10 @@
 # Viikko 1:
 * Aiheen sopiminen ohjaajan kanssa 
 
-* Palautus 1: sunnuntai 22.5. klo 23:59
-    * Aihe päätetty ja ilmoitettu ohjaajille. 
+* Palautus 1: tiistai 24.5. klo 11:00 (loput viikkopalautusdeadlinet maanantaisin)
+    * Aihe päätetty ja ilmoitettu ohjaajille (aloitustilaisuudessa ilmoitettu riittää, mikäli siinä ei ollut epäselvyyksiä). 
         * Ilmoita samalla myös käyttämäsi ohjelmointikieli ja aiotko suorittaa kurssin viiden opintopisteen laajuisena
-        * Tämä kannattaa tehdä hyvissä ajoin ennen palautusdeadlinea, varsinkin jos aiheen sopivuudesta on epävarmuutta
+        * Tämä kannattaa tehdä hyvissä ajoin ennen palautusdeadlinea, varsinkin jos aiheen sopivuudesta on epävarmuutta.  
     * Dokumentaatio: Määrittelydokumentti valmis. 
     * Viikkoraportti numero 1: Kirjoitettu ensimmäinen viikkoraportti (ks. [Palautukset](Palautukset))
     * Versionhallinta: Alustettu versionhallinta (Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään! Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
@@ -12,7 +12,7 @@
 
 # Viikko 2:
 
-* Palautus 2: sunnuntai 29.5. klo 23:59
+* Palautus 2: maanantai 30.5. klo 11:00
     * Dokumentaatio: Kirjoitettu koodi täysin kommentoitua (esim. Javalla tehdyssä työssä Javadoc-kommentit)
     * Viikkoraportti numero 2: ks. [Palautukset](Palautukset)
     * Ohjelma: Aloitettu ydinalueen toteutus käyttäen tarvittaessa esim. Javan valmiita tietorakenteita (ArrayList, HashMap yms.). Nämä korvataan myöhemmin omilla tietorakenteilla, mutta useissa tapauksissa ohjelman toteutus on helpompi aloittaa jostain muusta kuin tietorakenteista.
@@ -23,7 +23,7 @@
 * Ensimmäiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen
 * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
 
-* Palautus 3: sunnuntai 5.6. klo 23:59
+* Palautus 3: maanantai 6.6. klo 11:00
     * Dokumentaatio: Kirjoitettu koodi kommentoitu.
     * Viikkoraportti numero 3
     * Ohjelma: Ohjelman ydinalue edennyt, aloitettu mahdollisesti jo omien tietorakenteiden toteutus.
@@ -32,7 +32,7 @@
 # Viikko 4:
 * Toiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen
 
-* Palautus 4: sunnuntai 12.6. klo 23:59
+* Palautus 4: maanantai 13.6. klo 11:00
     * Ensimmäinen vertaisarviointi tehtynä
     * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
     * Viikkoraportti numero 4
@@ -42,7 +42,7 @@
  
 # Viikko 5:
 
-* Palautus 5: sunnuntai 19.6. klo 23:59
+* Palautus 5: maanantai 20.6. klo 11:00
    * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutus- ja testausdokumentaatiota kirjoitettu.
    * Viikkoraportti numero 5
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
@@ -53,7 +53,7 @@
 
 * Demotilaisuus (tarkka aika ilmoitetaan/sovitaan myöhemmin).
 
-# LOPULLINEN PALAUTUS sunnuntai 26.6. klo 23:59
+# LOPULLINEN PALAUTUS maanantai 27.6. klo 11:00
 * Dokumentaatio: 
     * 100% kommentoitu koodi (jos käytit Javaa, generoi Javadoc ja lisää palautukseen)
     * Valmiit dokumentit:
