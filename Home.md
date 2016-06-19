@@ -12,8 +12,8 @@ Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 ## Ohjaus
 Ohjausta alustavasti keskiviikkoisin klo 14:15-16 luokassa B221, muita ohjausaikoja voi sopia tarvittaessa. 
 
-## Demotilaisuudet
-Kaikille pakollinen demotilaisuus järjestetään viimeisellä viikolla (20.-23.6.). Tarkka aika ilmoitetaan/sovitaan myöhemmin. 
+## Demotilaisuus
+Demotilaisuus järjestetään torstaina 23.6. klo 12-14 luokassa C220. 
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
