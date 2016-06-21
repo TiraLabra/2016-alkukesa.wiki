@@ -51,7 +51,7 @@
 
 # Viikko 6:
 
-* Demotilaisuus (tarkka aika ilmoitetaan/sovitaan myöhemmin).
+* Demotilaisuus torstaina 23.6. klo 12-14 salissa C220.
 
 # LOPULLINEN PALAUTUS maanantai 27.6. klo 11:00
 * Dokumentaatio: 
