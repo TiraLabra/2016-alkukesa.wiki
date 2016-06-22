@@ -53,7 +53,7 @@
 
 * Demotilaisuus torstaina 23.6. klo 12-14 salissa C220.
 
-# LOPULLINEN PALAUTUS maanantai 27.6. klo 11:00
+# LOPULLINEN PALAUTUS tiistai 28.6. klo 11:00
 * Dokumentaatio: 
     * 100% kommentoitu koodi (jos käytit Javaa, generoi Javadoc ja lisää palautukseen)
     * Valmiit dokumentit:
