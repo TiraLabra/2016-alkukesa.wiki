@@ -10,6 +10,7 @@ Kaikille pakollinen aloitustilaisuus keskiviikkona 18.5. klo 16-18 luokassa B119
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
 ## Ohjaus
+Ke 22.6. ohjaus klo 14-15
 Ohjausta alustavasti keskiviikkoisin klo 14:15-16 luokassa B221, muita ohjausaikoja voi sopia tarvittaessa. 
 
 ## Demotilaisuus
