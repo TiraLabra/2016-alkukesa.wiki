@@ -65,7 +65,7 @@
 
 * Ohjelma: 
     * Suoritettava ohjelma (esim. jar-tiedosto)
-        * ohjeita suoritettavan jar-tiedoston tekemiseen mavenilla esim. [kesän javalabran sivuilla](https://github.com/javaLabra/Javalabra2016-alkukesa/blob/master/ohjeet/Deadline-6-lopullinen-palautus.md)
+        * jos käytät mavenia, niin ohjeita suoritettavan jar-tiedoston tekemiseen esim. [kesän javalabran sivuilla](https://github.com/javaLabra/Javalabra2016-alkukesa/blob/master/ohjeet/Deadline-6-lopullinen-palautus.md)
     * Kaikki tietorakenteet ja algoritmit toteutettu itse 
     * Työ valmis ja hiottu
 
